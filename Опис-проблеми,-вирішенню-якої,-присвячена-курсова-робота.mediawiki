@@ -37,7 +37,7 @@
 ** Отримання даних про депозити та кредити банків із сайту [https://tables.finance.ua/ua/credit_deposit/deposit#app-tabloid/client=nat&sort=0.1 finance.ua] - платформа реалізована, за підтримки Мінфін
 
 === Джерела ===
-[https://uk.wikipedia.org/wiki/Емісія_(економіка) Wikipedia - Емісія]</br>
-[https://stud.com.ua/19833/ekonomika/mizhnarodni_valyutni_fondovi_birzhi Міжнародні Фондові Біржі]</br>
-[https://uk.wikipedia.org/wiki/Інфляція Wikipedia - Інфляція]</br>
+[https://uk.wikipedia.org/wiki/Емісія_(економіка) Wikipedia - Емісія]<br/>
+[https://stud.com.ua/19833/ekonomika/mizhnarodni_valyutni_fondovi_birzhi Міжнародні Фондові Біржі]<br/>
+[https://uk.wikipedia.org/wiki/Інфляція Wikipedia - Інфляція]<br/>
 [https://uk.wikipedia.org/wiki/Банк Wikipedia - Банк]

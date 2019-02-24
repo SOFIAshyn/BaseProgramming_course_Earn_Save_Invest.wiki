@@ -1,1 +1,8 @@
-== Опис функціональних можливостей API ==
+=== Дані Міжнародного Фондової Біржі ===
+.JSON формат - [https://www.alphavantage.co API]
+
+=== Дані про курс національної валюти ===
+.JSON формат - [https://minfin.com.ua/help/api/mb/ API]
+
+=== Дані про депозити та кредити банків, дійсних на території України ===
+.html формат - [https://tables.finance.ua/ua/credit_deposit/deposit#app-tabloid/client=nat&sort=0.1 Webpage]

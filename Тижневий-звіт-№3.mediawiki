@@ -1,10 +1,13 @@
 === Корисні джерела ===
+* [https://trello.com/b/033MwKI0/earnsaveinvest Trello]
 * [https://www.analyticsvidhya.com/blog/2015/12/complete-tutorial-time-series-modeling/ як працюватиме AI]
 * Stocker - prediction and analisys of data
 ** [https://github.com/WillKoehrsen/Data-Analysis/tree/master/stocker GitHub - stocker]
 ** [https://neurohive.io/ru/tutorial/analiz-dannyh-na-python-postroenie-modeli-fondovogo-rynka-so-stocker/ article - stocker]
 ** [https://www.nasdaq.com/symbol/aapl/interactive-chart?timeframe=1y - stock ticker]
 ** to compare later [https://finance.yahoo.com/?guccounter=1 stockes on webpage]
+** [https://neurohive.io/ru/tutorial/analiz-dannyh-na-python-postroenie-modeli-fondovogo-rynka-so-stocker/ rus - ai]
+** 
 * Changes in API planes - 
 ** To know the company name at the Біржах we should know its [http://www.nasdaq.com/screening/companies-by-name.aspx?letter=A&render=download stock ticker - .CSV]
 * Alpha Vantage

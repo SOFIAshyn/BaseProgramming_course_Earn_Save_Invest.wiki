@@ -8,4 +8,5 @@
 * Changes in API planes - 
 ** To know the company name at the Біржах we should know its [http://www.nasdaq.com/screening/companies-by-name.aspx?letter=A&render=download stock ticker - .CSV]
 * Alpha Vantage
-** [https://github.com/RomelTorres/alpha_vantage alpha_vantage - git]
+** We can search for Foreign Exchange HERE!
+[https://github.com/RomelTorres/alpha_vantage alpha_vantage - git]

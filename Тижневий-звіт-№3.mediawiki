@@ -1,15 +1,21 @@
-=== Корисні джерела ===
-* [https://trello.com/b/033MwKI0/earnsaveinvest Trello]
-* [https://www.analyticsvidhya.com/blog/2015/12/complete-tutorial-time-series-modeling/ як працюватиме AI]
-* Stocker - prediction and analisys of data
-** [https://github.com/WillKoehrsen/Data-Analysis/tree/master/stocker GitHub - stocker]
-** [https://neurohive.io/ru/tutorial/analiz-dannyh-na-python-postroenie-modeli-fondovogo-rynka-so-stocker/ article - stocker]
-** [https://www.nasdaq.com/symbol/aapl/interactive-chart?timeframe=1y - stock ticker]
-** to compare later [https://finance.yahoo.com/?guccounter=1 stockes on webpage]
-** [https://neurohive.io/ru/tutorial/analiz-dannyh-na-python-postroenie-modeli-fondovogo-rynka-so-stocker/ rus - ai]
-** 
-* Changes in API planes - 
-** To know the company name at the Біржах we should know its [http://www.nasdaq.com/screening/companies-by-name.aspx?letter=A&render=download stock ticker - .CSV]
-* Alpha Vantage
-** We can search for Foreign Exchange HERE!
-[https://github.com/RomelTorres/alpha_vantage alpha_vantage - git]
+=== Результати ===
+* Створено дошку Earn_Save_Invest в [https://trello.com/b/033MwKI0/earnsaveinvest Trello] - для зручної організації роботи
+* Прочитано інформацію про організацію процесу передбачення стану акцій компанії фондових бірж
+* Виявлено наявні бібліотеки для візуалізації даних з МФБ
+* Виконана робота з побудовою графіків по даних з МФБ, за допомогою alpha vantage.
+* Побудовано графіки передбачення стану акцій компаній, за допомогою Stocker
+* Виявлено проблемні точки бібліотеки Stocker
+* Здійснена спроба виправити помилку - досі в процесі
+* Опрацьовано [http://www.nasdaq.com/screening/companies-by-name.aspx?letter=A&render=download .csv] файл з даними про компанії з МФБ
+* Створено власну базу - companies.csv, де знаходяться лише необхідні дані про компанії з МФБ
+* Виявлено, що потрібно побудувати графік для передбачення курсу гривні
+* Виявлено звідки можна зчитувати дані про курс валюти з [https://github.com/RomelTorres/alpha_vantage alpha_vantage alpha vantage], проте знайдено проблему і вирішено брати дані з API Національного Банку України
+
+=== Проблеми ===
+* Графіки за допомогою alpha vantage не вміють передбачувати дані
+* Графіки, які будує Stocker використовують застарілу інформацію
+* Щоб передбачити графік рівня інфляції (курсу гривні) потрібно розібратись із лінійною регресією або пробувати використати передбачення, яке використовує Stocker
+
+=== Вирішення ===
+* Об'єднати дані зі Stocker та alpha vantage - підлаштувати під себе бібліотеку Stocker
+* Написати власну систему передбачення рівня інфляції (курсу гривні) 

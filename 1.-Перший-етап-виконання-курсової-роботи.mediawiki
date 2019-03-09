@@ -82,3 +82,4 @@
 
 ''' Дані про депозити та кредити банків, дійсних на території України '''
 .html формат - [https://tables.finance.ua/ua/credit_deposit/deposit#app-tabloid/client=nat&sort=0.1 Webpage]
+=== ===

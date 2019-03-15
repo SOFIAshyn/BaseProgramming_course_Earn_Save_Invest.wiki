@@ -47,3 +47,6 @@
 * Об'єднати дані зі Stocker та alpha vantage - підлаштувати під себе бібліотеку Stocker
 * Написати власну систему передбачення рівня інфляції (курсу гривні) 
 === Тижневий звіт №4 ===
+* Необхідною є робота з даними бібліотеки Pands - [https://paper.dropbox.com/doc/Pandas-XQnT7w14iZRcEZFgf5CpK Pandas doc]
+** [https://www.shanelynn.ie/select-pandas-dataframe-rows-and-columns-using-iloc-loc-and-ix/ Корисні функції]
+** [https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.reset_index.html Reset and add index]

@@ -47,7 +47,16 @@
 * Об'єднати дані зі Stocker та alpha vantage - підлаштувати під себе бібліотеку Stocker
 * Написати власну систему передбачення рівня інфляції (курсу гривні) 
 === Тижневий звіт №4 ===
-* Необхідною є робота з даними бібліотеки Pandas (для передбачень графіків потрібних показників) - [https://paper.dropbox.com/doc/Pandas-XQnT7w14iZRcEZFgf5CpK Pandas doc]
+
+''' Проблеми '''
+
+* Необхідною є робота з даними бібліотеки Pandas - потрібно вивчити деталі бібліотеки
+* Потрібно створити формулу для як найкращого надання порад щодо витрат користувачу
+* Потрібно знати реальні показники витрат та заощаджень людей
+
+''' Вирішення '''
+
+*  Робота з даними бібліотеки Pandas (для передбачень графіків потрібних показників) - [https://paper.dropbox.com/doc/Pandas-XQnT7w14iZRcEZFgf5CpK Pandas doc]
 ** [https://www.shanelynn.ie/select-pandas-dataframe-rows-and-columns-using-iloc-loc-and-ix/ Корисні функції]
 ** [https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.reset_index.html Reset and add index]
 * Відвано консультацію з фахівцем з економіки

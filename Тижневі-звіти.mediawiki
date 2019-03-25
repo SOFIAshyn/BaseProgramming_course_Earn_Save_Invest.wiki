@@ -61,7 +61,7 @@
 ** [https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.reset_index.html Reset and add index]
 * Відвідано консультацію з фахівцем з економіки
 * Створено приблизну формулу обчислення витрат
-* Створено соціологічне опитування [Google Forms https://docs.google.com/a/ucu.edu.ua/forms/d/1NahkML5lMGrPfhNz04iDJyadRdyxri5YUjQ7NPrIciM/edit?usp=drivesdk]
+* Створено соціологічне опитування [https://docs.google.com/a/ucu.edu.ua/forms/d/1NahkML5lMGrPfhNz04iDJyadRdyxri5YUjQ7NPrIciM/edit?usp=drivesdk Google Forms]
 === Тижневий звіт №5 ===
 
 ''' Проблеми '''
@@ -72,4 +72,4 @@
 
 * Зустріч та консультація з фінансовим консультатом
 * Створено приблизну покращену формулу обчислення витрат
-* Зібрано дані з соціологічного опитування [Google Forms https://docs.google.com/a/ucu.edu.ua/forms/d/1NahkML5lMGrPfhNz04iDJyadRdyxri5YUjQ7NPrIciM/edit?usp=drivesdk]
+* Зібрано дані з соціологічного опитування [[Google Forms|https://docs.google.com/a/ucu.edu.ua/forms/d/1NahkML5lMGrPfhNz04iDJyadRdyxri5YUjQ7NPrIciM/edit?usp=drivesdk]]

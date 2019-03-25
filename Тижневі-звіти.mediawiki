@@ -59,6 +59,17 @@
 *  Робота з даними бібліотеки Pandas (для передбачень графіків потрібних показників) - [https://paper.dropbox.com/doc/Pandas-XQnT7w14iZRcEZFgf5CpK Pandas doc]
 ** [https://www.shanelynn.ie/select-pandas-dataframe-rows-and-columns-using-iloc-loc-and-ix/ Корисні функції]
 ** [https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.reset_index.html Reset and add index]
-* Відвано консультацію з фахівцем з економіки
+* Відвідано консультацію з фахівцем з економіки
 * Створено приблизну формулу обчислення витрат
 * Створено соціологічне опитування [Google Forms https://docs.google.com/a/ucu.edu.ua/forms/d/1NahkML5lMGrPfhNz04iDJyadRdyxri5YUjQ7NPrIciM/edit?usp=drivesdk]
+=== Тижневий звіт №5 ===
+
+''' Проблеми '''
+
+* Розрахунок витрат та 
+
+''' Вирішення '''
+
+* Зустріч та консультація з фінансовим консультатом
+* Створено приблизну покращену формулу обчислення витрат
+* Зібрано дані з соціологічного опитування [Google Forms https://docs.google.com/a/ucu.edu.ua/forms/d/1NahkML5lMGrPfhNz04iDJyadRdyxri5YUjQ7NPrIciM/edit?usp=drivesdk]

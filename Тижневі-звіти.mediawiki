@@ -98,6 +98,7 @@
 ''' Вирішення '''
 
 * Корисні джерела для майбутнього розширення [[Rapid Finance API|https://rapidapi.com/category/Finance]]
+* Cool for future data needs [[Kaggle|https://www.kaggle.com/borismarjanovic/price-volume-data-for-all-us-stocks-etfs]]
 
 === Тижневий звіт №8 ===
 

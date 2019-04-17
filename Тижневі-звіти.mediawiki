@@ -97,7 +97,7 @@
 
 ''' Вирішення '''
 
-* 
+* Корисні джерела для майбутнього розширення [[Rapid Finance API|https://rapidapi.com/category/Finance]]
 
 === Тижневий звіт №8 ===
 

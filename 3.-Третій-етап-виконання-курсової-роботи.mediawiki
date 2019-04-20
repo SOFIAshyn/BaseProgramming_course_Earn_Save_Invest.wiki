@@ -86,5 +86,7 @@
 <br>
 Діаграма класів помилок, для користувача:
 [[https://github.com/SOFIAshyn/Earn_Save_Invest/blob/master/diagrams/IMG_6041.jpg]]
-
+<br>
+Діаграма класу BankUpdate:
+[[picute]]
 

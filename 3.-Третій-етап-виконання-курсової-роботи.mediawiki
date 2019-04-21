@@ -119,4 +119,4 @@
 [[https://github.com/SOFIAshyn/Earn_Save_Invest/blob/master/diagrams/IMG_6041.jpg]]
 <br>
 Діаграма класу BankUpdate:
-[[picute]]
+[[https://github.com/SOFIAshyn/Earn_Save_Invest/blob/master/diagrams/photo_2019-04-22_02-02-10.jpg]]

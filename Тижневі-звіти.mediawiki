@@ -125,7 +125,7 @@
 
 ''' Вирішення '''
 
-* [[Predict House Prices || https://medium.freecodecamp.org/how-to-build-your-first-neural-network-to-predict-house-prices-with-keras-f8db83049159]]
+* [[Predict House Prices | https://medium.freecodecamp.org/how-to-build-your-first-neural-network-to-predict-house-prices-with-keras-f8db83049159]]
 * Дізнались, що існує уераїнська компанія, яка передбачає витрати користувачів на комунальні послуги (від Microsoft Head of AI in Central Europe) - корисно, для майбутньої співпраці
 * Розроблено кдаси для коректного зчитування інформації користувача
 * Розоблено класи для обробки витрат користувача
@@ -168,6 +168,14 @@
 * Реалізовано щоденне оновлення даних МФБ, о 13:00
 
 * [[Pandas lifehacks|https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.date_range.html]]
+
+=== Тижневий звіт №12 ===
+
+''' Проблеми '''
+
+*  Не виникло
+
+''' Вирішення '''
 
 * Почищено код від коментарів та зайвих виведень
 

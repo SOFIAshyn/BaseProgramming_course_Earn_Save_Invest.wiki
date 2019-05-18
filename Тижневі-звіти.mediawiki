@@ -158,7 +158,6 @@
 *  Не виникло
 
 ''' Вирішення '''
- 
 * [[NASDAQ - top 100|https://www.nasdaq.com/quotes/nasdaq-100-stocks.aspx]]
 
 * Обробка топ 100 популярних компаній на біржі NASDAQ
